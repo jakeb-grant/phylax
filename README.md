@@ -1,5 +1,10 @@
 # phylax
 
+> **No longer maintained.** This is the final release and the repository is archived.
+> Forks are welcome.
+>
+> Use [Soteria](https://github.com/imvaskel/soteria), which phylax was forked from, or the prompt in a [Strand](https://strand.jacobgrant.dev) shell.
+
 A Polkit authentication agent written in GTK4 for Arch Linux.
 
 [![AUR](https://img.shields.io/aur/version/phylax-git?label=AUR&logo=archlinux)](https://aur.archlinux.org/packages/phylax-git)
